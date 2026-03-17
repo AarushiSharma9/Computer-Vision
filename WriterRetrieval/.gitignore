@@ -1,0 +1,6 @@
+*.pkl
+*.gz
+*.txt
+data/
+datasets/
+__pycache__/
